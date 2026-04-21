@@ -1042,3 +1042,30 @@ body {
 .contact-link:hover {
   opacity: 1;
 }
+@media (max-width: 768px) {
+  .projects__track {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    overflow-x: visible;
+    padding: 0 1.25rem;
+  }
+
+  .project-card {
+    width: 100%;
+    max-width: none;
+  }
+
+  .project-card__poster--1 .project-card__image--1 {
+    filter: brightness(1.3) contrast(0.9) saturate(1.05);
+  }
+
+  .project-card__poster--1 .project-card__image-overlay {
+    background: linear-gradient(
+      to top,
+      rgba(10, 10, 10, 0.12) 0%,
+      rgba(10, 10, 10, 0.04) 40%,
+      transparent 75%
+    );
+  }
+}
